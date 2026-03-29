@@ -1,0 +1,19 @@
+import React , {useState} from "react";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import Upload from "./pages/Upload";
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
+export default function App()
+{
+  return(
+    <BrowserRouter>
+      <Navbar/>
+      <Routes>
+          <Route path = "/" element = { <Home/> }/>
+          <Route path = "/upload" element = { <Upload/> }/>
+      </Routes>
+    </BrowserRouter>
+  )
+
+}

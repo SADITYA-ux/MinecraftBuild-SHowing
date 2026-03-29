@@ -1,0 +1,59 @@
+.home-container {
+    min-height: 100vh;
+    background-image: 
+        linear-gradient(rgba(27, 27, 27, 0.4), rgba(32, 32, 32, 0.4)),
+        url("/Frontend/public/Background/Minecraft2.webp");
+    background-size: cover;
+    padding: 2rem 1rem;
+}
+
+.home-title {
+    text-align: center;
+    margin: 2rem 0 1rem 0;
+    font-size: 2.5rem;
+    color: #51ff00;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.home-subtitle {
+    text-align: center;
+    color: #00ff22;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 0.5;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .home-container {
+        padding: 1rem;
+    }
+    
+    .home-title {
+        font-size: 1.8rem;
+        margin: 1rem 0 0.5rem 0;
+    }
+    
+    .home-subtitle {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-title {
+        font-size: 1.5rem;
+    }
+    
+    .home-subtitle {
+        font-size: 0.9rem;
+    }
+}
